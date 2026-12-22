@@ -243,6 +243,7 @@ body:has(.hero-projects) {
 .hero-projects>article>.hero-content>.main-img {
   display: block;
   width: auto;
+  margin: auto;
   height: 60%;
   margin-top: var(--hero-min-height);
 }
